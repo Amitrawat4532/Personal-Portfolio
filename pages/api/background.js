@@ -28,15 +28,24 @@ const background = [
         expCards: [
             {
                 id: 1,
-                title: 'Pearl Organisation',
-                role: 'Frontend Developer',
-                url: 'https://www.pearlorganisation.com',
-                desc: 'As a frontend developer, I use React, Next & WordPress to build user interfaces for web applications.',
-                year: '02/2024 - Present',
+                title: 'Ebizon Digital',
+                role: 'Analyst Programmer',
+                url: 'https://www.ebizondigital.com/',
+                desc: 'As a frontend developer, I use React, Next Shopify & WordPress to build user interfaces for web applications.',
+                year: '08/2024 - Present',
                 location: 'Dehradun'
             },
             {
                 id: 2,
+                title: 'Pearl Organisation',
+                role: 'Frontend Developer',
+                url: 'https://www.pearlorganisation.com',
+                desc: 'As a frontend developer, I use React, Next & WordPress to build user interfaces for web applications.',
+                year: '02/2024 - 08/2024',
+                location: 'Dehradun'
+            },
+            {
+                id: 3,
                 title: 'Rovae Incorporation',
                 role: 'Intern',
                 url: 'https://www.rovae.in/',

@@ -1,17 +1,17 @@
 export const NAME = 'Suchit Rawat';
 
-export const DESIGNATION = `Front End Web Developer | WordPress Developer | React/Next Developer`;
+export const DESIGNATION = `Front End Web Developer | WordPress Developer | React/Next Developer | Shopify Developer`;
 
 export const DETAILS = {
   Residence: 'India',
   City: 'Dehradun',
-  Age: '23',
+  Age: '25',
 };
 
 export const SKILLS = [
   {
     title: 'React Developer',
-    level: '80%',
+    level: '70%',
   },
   {
     title: 'Next Developer',
@@ -24,7 +24,7 @@ export const SKILLS = [
   },
   {
     title: 'Shopify Developer',
-    level: '83%',
+    level: '90%',
   },
 ];
 
@@ -38,13 +38,11 @@ export const TECH_STACK = [
   'CSS',
   'SCSS',
   'TailwindCSS',
-  'Chakra UI',
   'REST API',
   'Git',
   'GitHub',
   'WordPress',
   'Shopify',
-  'Webflow'
 
 ];
 
@@ -54,5 +52,5 @@ export const CONTACTS = {
 };
 export const SOCIAL_LINKS = {
   GITHUB: 'https://github.com/Amitrawat4532',
-  LINKEDIN: 'https://www.linkedin.com/in/suchit-singh-368a05229/',
+  LINKEDIN: 'https://www.linkedin.com/in/suchit-rawat/',
 };

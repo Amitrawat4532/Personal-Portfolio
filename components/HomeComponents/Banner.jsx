@@ -44,13 +44,13 @@ const Banner = () => {
                 <div className="grid grid-cols-2 gap-12 mt-4  md:flex items-center justify-center w-full px-4 xl:px-8 2xl:px-16">
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>10+</span>
+                        <span className='text-base md:text-lg text-Green font-bold'>60+</span>
                         <span className='text-xs text-Snow'>Completed Projects</span>
                     </div>
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>8+</span>
-                        <span className='text-xs text-Snow'>Freelance Clients</span>
+                        <span className='text-base md:text-lg text-Green font-bold'>18+</span>
+                        <span className='text-xs text-Snow'>Freelance Projects Completed</span>
                     </div>
 
                 </div>

@@ -7,10 +7,10 @@ const Languages = () => {
 
     useEffect(() => {
         const timer = setInterval(() => {
-            if (hindi < 98) {
+            if (hindi < 100) {
                 sethindi(prevCount => prevCount + 1);
             }
-            if (english < 88) {
+            if (english < 80) {
                 setEnglish(prevCount => prevCount + 1);
             }
         }, 30);

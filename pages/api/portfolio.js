@@ -1,6 +1,60 @@
 const portfolio = [
     {
         id: 0,
+        projectName: "LuvPress",
+        url: "https://luvpress.in/",
+        image: "projects/luvpressdesktop.png",
+        projectDetail: "E-commerce Website",
+        technologiesUsed: [
+            {
+                tech: "Next JS"
+            },
+            {
+                tech: "WordPress Backend"
+            },
+            {
+                tech: "TailwindCSS"
+            },
+        ]
+    },
+    {
+        id: 1,
+        projectName: "SimplyInked",
+        url: "https://simplyinked.com/",
+        image: "projects/simplyink.png",
+        projectDetail: "Tattoo Studio Website",
+        technologiesUsed: [
+            {
+                tech: "Shopify"
+            },
+        ]
+    },
+    {
+        id: 2,
+        projectName: "NRP Ayurveda",
+        url: "https://nrpayurveda.com/",
+        image: "projects/nrp.png",
+        projectDetail: "Ayurveda Store",
+        technologiesUsed: [
+            {
+                tech: "WordPress"
+            },
+        ]
+    },
+    {
+        id: 3,
+        projectName: "Baith rlgn",
+        url: "https://www.baithrgn.com/",
+        image: "projects/baith.png",
+        projectDetail: "SWIMBAIT ENTERTAINMENT",
+        technologiesUsed: [
+            {
+                tech: "Shopify"
+            },
+        ]
+    },
+    {
+        id: 4,
         projectName: "Rafa India",
         url: "https://www.rafaindia.in/",
         image: "projects/rafaindia.png",
@@ -14,23 +68,9 @@ const portfolio = [
             },
         ]
     },
+   
     {
-        id: 1,
-        projectName: "Trektoigatpuri",
-        url: "https://trekhills-techchaze.vercel.app/",
-        image: "projects/trekkings.png",
-        projectDetail: "Travel Booking Website",
-        technologiesUsed: [
-            {
-                tech: "Next JS"
-            },
-            {
-                tech: "TailwindCSS"
-            },
-        ]
-    },
-    {
-        id: 2,
+        id: 5,
         projectName: "ParmaAcademy",
         url: "https://parmaacademy.com/",
         image: "projects/parma.png",
@@ -48,7 +88,7 @@ const portfolio = [
         ]
     },
     {
-        id: 3,
+        id: 6,
         projectName: "Adwso.org",
         url: "https://adwso.org/",
         image: "projects/adwso.png",
@@ -60,31 +100,7 @@ const portfolio = [
         ]
     },
     {
-        id: 4,
-        projectName: "Al-mas (Mas Gold Jwellery)",
-        url: "https://al-mas.in/",
-        image: "projects/al-mas.png",
-        projectDetail: "Discover the timeless elegance and exquisite craftsmanship of AL-MAS Jewelry.",
-        technologiesUsed: [
-            {
-                tech: "WordPress"
-            }
-        ]
-    },
-    {
-        id: 5,
-        projectName: "Sniffer Living",
-        url: "https://sniffer-living.com/",
-        image: "projects/sniffer-living.png",
-        projectDetail: "To be the leading provider of innovative and sustainable fragrance products that enrich the lives of our customers around the world. We strive to create unique sensory experiences through creativity, quality, and environmental responsibility, while raising awareness of the importance of the sense of smell and its positive impact on health and well-being",
-        technologiesUsed: [
-            {
-                tech: "WordPress"
-            }
-        ]
-    },
-    {
-        id: 6,
+        id: 7,
         projectName: "Earpods Pro",
         url: "https://applegsap.vercel.app/",
         image: "projects/earpods.png",
