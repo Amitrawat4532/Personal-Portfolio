@@ -1,32 +1,26 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx}",
-    "./components/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ['./pages/**/*.{js,jsx}', './components/**/*.{js,jsx}'],
   theme: {
     extend: {
       colors: {
-        Green: "#1fdf64",
-        Black: "#000",
-        DeepNightBlack: "#121212",
-        MidNightBlack: "#181818",
-        EveningBlack: "#1a1a1a",
-        DarkGray: "#282828",
-        SlateGray: "#404040",
-        LightGray: "#959595",
-        SilverGray: "#B3B3B3",
-        Snow: "#ffffff",
+        ink: '#000000',
+        coal: '#0A0A0A',
+        graphite: '#141414',
+        paper: '#EDEDE8',
+        mute: '#8C8C88',
+        line: 'rgba(237, 237, 232, 0.12)',
+        signal: '#3DDC84',
       },
       fontFamily: {
-        'cascadia-normal': ['cascadia-normal'],
-        'circular': ['circular-normal', 'sans-serif'],
-        'circular-light': ['circular-light', 'sans-serif'],
-        'circular-normal': ['circular-normal', 'sans-serif'],
-        'circular-medium': ['circular-medium', 'sans-serif'],
-        'circular-bold': ['circular-bold', 'sans-serif'],
-
-      }
+        sans: ['circular', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        serif: ['"Instrument Serif"', 'ui-serif', 'Georgia', 'serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
+      letterSpacing: {
+        tightest: '-0.06em',
+      },
     },
   },
-}
+  plugins: [],
+};
